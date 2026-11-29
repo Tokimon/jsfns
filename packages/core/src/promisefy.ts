@@ -9,6 +9,8 @@ export type PromisefiedFunction = (...args: any[]) => Promise<any>;
 /**
  * Converts a callback based action into one returning a Promise instead.
  *
+ * @summary Convert a callback-based function into one that returns a Promise.
+ *
  * @param fn - The callback to promisefy
  *
  * @returns The promisefied function

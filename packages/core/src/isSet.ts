@@ -6,6 +6,8 @@ import { getObjectName } from './getObjectName.js';
  * Works across realms (e.g. a Set created in an iframe), where `instanceof`
  * against the local realm's `Set` would fail.
  *
+ * @summary Check whether a value is a Set.
+ *
  * @param x - Argument to test
  *
  * @returns Whether the argument is a Set or not

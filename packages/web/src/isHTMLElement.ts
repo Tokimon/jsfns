@@ -4,10 +4,12 @@ import isWindow from './isWindow.js';
 import type { GlobalWindow } from './types.js';
 
 /**
- * Is the given object a HTMLElement node
+ * Is the given object an HTMLElement node
+ *
+ * @summary Check whether a value is an HTMLElement.
  *
  * @param obj - The object to check
- * @returns Is it a HTML element node
+ * @returns Is it an HTML element node
  *
  * @example
  *

@@ -4,6 +4,8 @@ import { toSafeFractionDigits } from './toSafeFractionDigits.js';
  * Rounds a number to at most a given number of decimals, without padding
  * shorter results with trailing zeroes.
  *
+ * @summary Round a number to at most a given number of decimals.
+ *
  * @param num - Number to round
  * @param decimalCount - Maximum number of decimals to round to
  *

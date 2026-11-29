@@ -9,6 +9,8 @@ import { inDOM } from './inDOM.js';
  * - display: none
  * - visibility: hidden.
  *
+ * @summary Check whether an element is effectively hidden.
+ *
  * @param elm - DOM element to test
  * @returns Is the element technically hidden or not
  *

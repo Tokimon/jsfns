@@ -17,6 +17,8 @@ export const defaultSettings: CamelCaseSettings = {
 /**
  * Transform a string into a camelCased word (eg. 'camel case' -> 'camelCase')
  *
+ * @summary Convert a string to camelCase.
+ *
  * @param input The string to format
  * @param settings The settings for the transform
  *

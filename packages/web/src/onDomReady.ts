@@ -3,6 +3,8 @@ import { on } from './on.ts';
 /**
  * Is the document ready state indicating that the document is ready to be manipulated
  *
+ * @summary Check whether the document is ready to be manipulated.
+ *
  * @returns Whether the document is ready or not
  *
  * @example
@@ -17,6 +19,8 @@ export function isDocComplete(): boolean {
 
 /**
  * Execute a given function once the document has finished loading
+ *
+ * @summary Run a function once the document has finished loading.
  *
  * @param handler - Function to execute once the document has finished loading
  *

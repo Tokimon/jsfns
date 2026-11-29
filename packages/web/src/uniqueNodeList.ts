@@ -1,8 +1,10 @@
 import { isDOMNode } from './isDOMNode.js';
 
 /**
- * Make a unique list of Elements from on or multiple Element collections
+ * Make a unique list of Elements from one or multiple Element collections
  * (usually as a result of some element selection method)
+ *
+ * @summary Merge element collections into a unique list.
  *
  * @typeParam T - The inferred element type of the given collections
  * @returns The unique list of elements

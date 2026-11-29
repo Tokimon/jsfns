@@ -8,6 +8,8 @@ import type { InsertResult } from './types.js';
  * from plain HTML) and insert that instead
  * (not possible when `elm` has no parent, e.g. it is detached or is the root `<html>` element)
  *
+ * @summary Insert a DOM element after a given DOM element
+ *
  * @param elm - The DOM element to insert after
  * @param insertElm - The DOM element to insert, or HTML (or a CSS selector) describing the element to create and insert
  * @returns The given element, or the created element with its type inferred from the leading tag
@@ -30,6 +32,8 @@ function insertAfter<E extends Element, T extends Element | string>(
 /**
  * Create an element from a CSS selector (or from plain HTML) and insert it after a given DOM element,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
+ *
+ * @summary Create an element from a CSS selector and insert it after a given DOM element,
  *
  * @param elm - The DOM element to insert after
  * @param insertElm - HTML (or a CSS selector) describing the element to create and insert

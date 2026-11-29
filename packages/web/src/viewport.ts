@@ -4,6 +4,8 @@ import type { GeneralWindow } from './types.js';
 /**
  * Get the current viewport element (scrolling element) of the current document, from a given element
  *
+ * @summary Get the current viewport (scrolling) element.
+ *
  * @param elm - Element to find the viewport element from
  * @returns The viewport element
  *

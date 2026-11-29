@@ -30,6 +30,8 @@ export type FromPointer<P extends string, T> = P extends `/${infer Head}/${infer
  * Needs a literal pointer. Only safe for loosely typed input (e.g. parsed JSON): the `false`
  * branch is wrong if `input` is already typed with the value at the pointer.
  *
+ * @summary Finds and validates the value at the end of the given property path, to be of a certain type
+ *
  * @example
  * ```ts
  * const isString = (value: unknown): value is string => typeof value === 'string';
@@ -42,8 +44,11 @@ export function validateProperty<const P extends string, T, I extends PointerArg
 	pointer: P,
 	validator: (value: unknown) => value is T,
 ): input is I & FromPointer<P, T>;
+
 /**
- * Checks if the given path ends up with a value that passes the check given validator.
+ * Checks if the given path ends up with a value that passes the given validator.
+ *
+ * @summary Finds and validates the value at the end of the given property path
  *
  * @typeParam T - Type of the value at the pointer. Not inferred, and not checked at runtime.
  *
@@ -51,7 +56,7 @@ export function validateProperty<const P extends string, T, I extends PointerArg
  * @param pointer - A JSON Pointer (e.g. `'/a/b/0'`), see `getByPointer`
  * @param validator - Validates the value, if found
  *
- * @returns Wether the given pointer is found and if the validation passes
+ * @returns Whether the given pointer is found and if the validation passes
  *
  * @example
  * ```ts

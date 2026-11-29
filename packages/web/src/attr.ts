@@ -1,6 +1,8 @@
 /**
  * Get/set the value of an attribute on a given DOM element
  *
+ * @summary Get or set an attribute on a DOM element.
+ *
  * @param elm - The DOM element to fetch/set the attribute from
  * @param attrName - Name of the attribute to handle
  * @param value - Value to insert into the attribute

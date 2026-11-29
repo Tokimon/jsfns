@@ -19,6 +19,8 @@ const WORDS = new RegExp(`${DIGIT}+|${ABBREVIATION}|${WORD}`, 'gu');
  * digits (`some99words`). Any other character, such as spaces, punctuation, `-` and `_`, separates
  * words and is dropped. Letters and digits from any language are supported.
  *
+ * @summary Split a string into its component words.
+ *
  * @param str - String to find words in
  * @returns The words found in the string, or an empty array if there are none
  *

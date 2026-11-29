@@ -7,6 +7,8 @@ import { isSet } from './isSet.js';
 /**
  * Is the given value considered empty.
  *
+ * @summary Check whether a value is considered empty.
+ *
  * @remarks
  *
  * - `null`, `undefined`, and `''` are always empty

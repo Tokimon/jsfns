@@ -6,6 +6,8 @@ import type { RGBTuple } from './RGBToHex.js';
 /**
  * Converts a Hexadecimal color to a RGB(A) color array
  *
+ * @summary Convert a hexadecimal color to an RGB(A) array.
+ *
  * @param hex - Hex color to convert to RGB
  *
  * @returns Array with RGB values or `null` if parsing fails

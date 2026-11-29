@@ -6,6 +6,8 @@ import { getObjectName } from './getObjectName.js';
  * Works across realms (e.g. a Map created in an iframe), where `instanceof`
  * against the local realm's `Map` would fail.
  *
+ * @summary Check whether a value is a Map.
+ *
  * @param x - Argument to test
  *
  * @returns Whether the argument is a Map or not

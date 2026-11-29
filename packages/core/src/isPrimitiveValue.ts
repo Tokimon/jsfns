@@ -5,8 +5,9 @@ import { isString } from './isString.js';
 /**
  * Is the given argument a primitive value (a string, a finite number or a boolean)
  *
- * @param x - Argument to test
+ * @summary Is the given argument a primitive value
  *
+ * @param x - Argument to test
  * @returns Whether the argument is a string, a finite number or a boolean
  *
  * @example

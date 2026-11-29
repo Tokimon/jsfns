@@ -3,6 +3,8 @@ import { isDOMChildNode } from './isDOMChildNode.ts';
 /**
  * Find the index of a DOM element amongst its siblings
  *
+ * @summary Find the index of a DOM element
+ *
  * @param elm - DOM element to find the index of
  * @returns The index of `elm`
  *

@@ -8,6 +8,8 @@ import { isObject } from './isObject.js';
  * Works across realms (e.g. an object literal from an iframe), by checking the
  * prototype chain instead of identity against this realm's `Object.prototype`.
  *
+ * @summary Check whether a value is a plain object, as opposed to a class instance, array, or built-in like `Date`/`Map`.
+ *
  * @param x - Argument to test
  *
  * @returns Whether the argument is a plain object or not

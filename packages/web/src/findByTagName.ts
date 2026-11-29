@@ -7,6 +7,8 @@ type Args = [elm: Maybe<Document | HTMLElement>, tagNames: string | string[]];
 /**
  * Find elements by given tag name
  *
+ * @summary Find elements by tag name.
+ *
  * @param tagNames - Tag name to find the elements by
  * @typeParam T - The inferred HTMLElement type of the found element(s)
  * @returns List of found DOM elements
@@ -21,6 +23,8 @@ function findByTagName<T extends HTMLElement>(tagNames: Args[1]): T[];
 
 /**
  * Find elements by given tag name
+ *
+ * @summary Find elements by tag name from a given element.
  *
  * @param elm - The DOM element to start the search from
  * @param tagNames - Tag name to find the elements by

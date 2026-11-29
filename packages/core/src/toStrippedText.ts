@@ -9,8 +9,9 @@
  * Case is kept, and the result can have a different length than the text. Letters without an
  * accent decomposition, like `ß`, are left as they are.
  *
- * @param text - The text to strip
+ * @summary Strip text down to a plain form with normalized characters
  *
+ * @param text - The text to strip
  * @returns The stripped text
  *
  * @example

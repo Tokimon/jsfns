@@ -2,7 +2,9 @@ import { toWords } from './toWords.js';
 
 /**
  * Transform phrase into a snake_case phrase
- * (eg. 'camelCase' -> 'camel-case' or 'spaced phrase' -> 'spaced-phrase')
+ * (eg. 'camelCase' -> 'camel_case' or 'spaced phrase' -> 'spaced_phrase')
+ *
+ * @summary Convert a string to snake_case.
  *
  * @param str - String to transform
  *

@@ -10,7 +10,11 @@ const failure: FailedPathResolution = { success: false, value: null };
  * Returns `{ success, value }`: use `success` to tell a missing path from a stored `null`
  * or `undefined`.
  *
- * @typeParam T - Type of the found value. Not inferred, and not checked at runtime.
+ * @summary Read a value from an object or array by path.
+ *
+ * @typeParam T - Optional type to assert the found value as (defaults to `unknown`).
+ *                Not inferred from `input` - since `path` can navigate to any depth,
+ *                there's no way to derive it automatically, so it must be given explicitly.
  *
  * @param input - The object or array to read from
  * @param path - A dot-separated string (`'a.b.0'`) or an array of keys (`['a', 'b', '0']`).

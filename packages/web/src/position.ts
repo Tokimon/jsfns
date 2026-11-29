@@ -31,6 +31,8 @@ function createPosition(elm: HTMLElement, top: number, left: number): Position {
 /**
  * Get the position of a DOM element relative to the document
  *
+ * @summary Get an element's absolute position.
+ *
  * @param elm - The DOM element to find the position of
  * @returns the absolute position of the element (a 0 position if `elm` is `null`)
  *
@@ -52,6 +54,8 @@ export function positionAbsolute(elm: HTMLElement | null): Position {
 /**
  * Get the position of a DOM element relative to its offset parent
  *
+ * @summary Get an element's relative position.
+ *
  * @param elm - The DOM element to find the position of
  * @returns the position relative to the offset parent (a 0 position if `elm` is `null`)
  *
@@ -72,6 +76,8 @@ export function positionRelative(elm: HTMLElement | null): Position {
 
 /**
  * Get the position of a DOM element relative to another DOM element
+ *
+ * @summary Get an element's position relative to another element.
  *
  * @param elm - The DOM element to find the position of
  * @param target - The DOM element to measure the position from (`null` gives the absolute position). Scroll offsets are not taken into account.

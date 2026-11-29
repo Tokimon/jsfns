@@ -3,6 +3,8 @@ import { getObjectName } from '@jsfns/core/getObjectName.js';
 /**
  * Is the given object a Blob object
  *
+ * @summary Check whether a value is a Blob object.
+ *
  * @param obj - The object to check
  * @returns Is it a Blob object or not
  *

@@ -27,6 +27,8 @@ export const voidTags = [
  * Is the given object a DOM element that can never have children (a "void" element,
  * e.g. `<input>`, `<img>`, `<br>`)
  *
+ * @summary Is the given object a void element
+ *
  * @param obj - The object to check
  * @returns Is it a void element or not
  *

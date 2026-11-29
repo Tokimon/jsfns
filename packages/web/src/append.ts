@@ -7,6 +7,8 @@ import type { InsertResult } from './types.js';
  * Append a DOM node to the end of `document.body`, or create an element from a CSS selector (or
  * from plain HTML) and append that instead
  *
+ * @summary Append a DOM node to `document.body`
+ *
  * @param insertElm - The DOM node to append, or HTML (or a CSS selector) describing the element to create and append
  * @returns The given node, or the created element with its type inferred from the leading tag name
  * (or `HTMLDivElement` when there is none) - see {@link InsertResult}
@@ -26,6 +28,8 @@ function append<T extends Node | string>(insertElm: T): InsertResult<T> | null;
  * Create an element from a CSS selector (or from plain HTML) and append it to the end of `document.body`,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
  *
+ * @summary Append an element created from a CSS selector to `document.body`
+ *
  * @param insertElm - HTML (or a CSS selector) describing the element to create and append
  * @returns The created element, typed as given
  *
@@ -40,6 +44,8 @@ function append<E extends Element>(insertElm: string): E | null;
 /**
  * Append a DOM node to the end of a given DOM element, or create an element from a CSS selector
  * (or from plain HTML) and append that instead
+ *
+ * @summary Append a DOM node to a given DOM element
  *
  * @param root - The DOM element to append to
  * @param insertElm - The DOM node to append, or HTML (or a CSS selector) describing the element to create and append
@@ -64,6 +70,8 @@ function append<R extends Element, T extends Node | string>(
 /**
  * Create an element from a CSS selector (or from plain HTML) and append it to the end of a given DOM element,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
+ *
+ * @summary Append an element created from a CSS selector to a given DOM element
  *
  * @param root - The DOM element to append to
  * @param insertElm - HTML (or a CSS selector) describing the element to create and append

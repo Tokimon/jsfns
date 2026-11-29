@@ -30,6 +30,8 @@ const cleanUpOptions: DeletePropertyOptions = { immutable: false, safe: true, cl
  * Remove a property from an object or array by following a path of keys.
  * The removal behavior is configurable via the given options.
  *
+ * @summary Remove a property from an object or array by path.
+ *
  * @param input - The object or array to remove from
  * @param path - A dot-separated string (e.g. `'a.b.0.c'`) or an array of keys
  *               (e.g. `['a', 'b', '0', 'c']`)

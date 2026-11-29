@@ -5,8 +5,9 @@ import { toWords } from './toWords.js';
  * Transform a string into a phrase of capitalized words separated by spaces
  * (eg. 'camelCase' -> 'Camel Case' or 'kebab-case' -> 'Kebab Case')
  *
- * @param str - String to transform
+ * @summary Transform a string into a phrase of capitalized words
  *
+ * @param str - String to transform
  * @returns The words of the string, capitalized and joined by a space
  *
  * @example

@@ -1,5 +1,5 @@
 /**
- * Represents the size (in pixels) for the sides of an elements box model (top, left, bottom, right).
+ * Represents the size (in pixels) for the sides of an element's box model (top, left, bottom, right).
  */
 export type BoxModelSectionMapping = {
 	/** The size (in pixels) of the top side. */
@@ -32,7 +32,9 @@ export type BoxModelMapping = {
 const num = (n: string) => Number.parseInt(n, 10);
 
 /**
- * Parses the box model numbers of an given Element (margin, padding and border widths)
+ * Parses the box model numbers of a given Element (margin, padding and border widths)
+ *
+ * @summary Parse the margin, padding, and border sizes of an element.
  *
  * @param elm - The element to parse numbers from
  * @returns The mapping of the box model

@@ -4,6 +4,8 @@ import type { GeneralWindow } from './types.js';
 /**
  * Is the given object a Window object (eg. window or IFrame.contentWindow)
  *
+ * @summary Check whether a value is a Window object.
+ *
  * @param obj - The object to check
  * @returns Is it a Window object or not
  *

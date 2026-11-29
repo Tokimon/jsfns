@@ -11,6 +11,8 @@ export type ChildNodeWithParent = Omit<ChildNode, ChildNodeParentProps> & {
 /**
  * Is the given object a DOM node child of a DOM element
  *
+ * @summary Check whether a value is a DOM node with a parent element.
+ *
  * @param obj - The object to check
  * @returns Is it a DOM child node or not
  *

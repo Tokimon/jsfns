@@ -4,6 +4,8 @@ import { clamp } from './clamp.js';
  * Rounds a number and clamps it to 0-100, the range `Number.prototype.toFixed`
  * and `toExponential` accept as their fraction-digits argument.
  *
+ * @summary Clamp a fraction-digit count to the 0-100 range.
+ *
  * @param decimals - The desired number of fraction digits
  *
  * @returns A safe fraction-digit count between 0 and 100

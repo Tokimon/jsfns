@@ -8,6 +8,8 @@ import { viewport } from './viewport.js';
  * Find the size of the content (scrollable area minus padding) of a DOM element, document or window
  * (Getting the size of the viewport if `document` or `window` is given)
  *
+ * @summary Get an element's scrollable content size, excluding padding.
+ *
  * @param element - The DOM element (or window) to find the size of
  * @returns Object describing width and height of the element
  *

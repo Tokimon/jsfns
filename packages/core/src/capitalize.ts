@@ -5,6 +5,8 @@
  * word is left untouched, so existing capitals (like in abbreviations) are not lowercased, and `_`
  * does not separate words. Letters from any language are supported.
  *
+ * @summary Capitalize each word in a phrase.
+ *
  * @param str - String to capitalize
  *
  * @returns The string with each word capitalized

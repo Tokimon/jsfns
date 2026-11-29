@@ -4,6 +4,8 @@ import { isDOMFragment } from './isDOMFragment.js';
 /**
  * Is the given object a DOM node that can contain child DOM nodes
  *
+ * @summary Check whether a value is a DOM node that can contain children.
+ *
  * @param obj - The object to check
  * @returns Is it a DOM container or not
  *

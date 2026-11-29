@@ -1,6 +1,8 @@
 /**
  * Is the given object a DOM Node
  *
+ * @summary Check whether a value is a DOM node.
+ *
  * @param obj - The object to check
  * @returns Is it a DOM node or not
  *

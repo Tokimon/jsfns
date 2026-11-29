@@ -3,6 +3,8 @@ import { uniqueNodeList } from './uniqueNodeList.js';
 /**
  * Find a DOM element with the given ID
  *
+ * @summary Find an element by its ID.
+ *
  * @param id - ID to find the element by
  * @typeParam T - The inferred HTMLElement type of the found element
  * @returns The found element
@@ -17,9 +19,11 @@ import { uniqueNodeList } from './uniqueNodeList.js';
 function findById<T extends HTMLElement>(id: string): T | null;
 
 /**
- * Find a DOM elements from a list of IDs
+ * Find DOM elements from a list of IDs
  *
- * @param ids - ID to find the element by
+ * @summary Find elements from a list of IDs.
+ *
+ * @param ids - IDs to find the elements by
  * @typeParam T - The inferred HTMLElement type of the found elements
  * @returns The found elements
  *

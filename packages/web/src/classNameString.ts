@@ -1,7 +1,7 @@
 import { isObject } from '@jsfns/core/isObject.js';
 import { isString } from '@jsfns/core/isString.js';
 
-/** The various input valid for classNameString */
+/** The various inputs valid for classNameString */
 export type SimpleClassNameInput = string | Record<string, boolean | undefined>;
 
 /** All valid inputs for classNameString */
@@ -9,6 +9,8 @@ export type ClassNamesInput = SimpleClassNameInput | ClassNamesInput[];
 
 /**
  * Create a string of names that will be used as class names for a given element.
+ *
+ * @summary Build a class name string from various inputs.
  *
  * @param args a single class name or a record of class name: boolean
  * @returns The list of class names (eg. "my-elm open active")

@@ -7,7 +7,9 @@ export type ChunkStringOptions = {
 };
 
 /**
- * Split a String up into smaller strings of a give size (eg. 'ABCDEF' -> [AB,CD,EF])
+ * Split a String up into smaller strings of a given size (eg. 'ABCDEF' -> [AB,CD,EF])
+ *
+ * @summary Split a string into smaller chunks of a given size.
  *
  * @param str - String to split up
  * @param options - The configuration options

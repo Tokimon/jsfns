@@ -1,9 +1,11 @@
 /**
  * Is the given argument a boolean
  *
+ * @summary Check whether a value is a boolean.
+ *
  * @param x - Argument to test
  *
- * @returns Whether the argument a Boolean or not
+ * @returns Whether the argument is a Boolean or not
  *
  * @example
  * ```ts

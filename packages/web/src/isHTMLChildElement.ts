@@ -1,15 +1,17 @@
 import { isHTMLElement } from './isHTMLElement.js';
 
-/** A HTML Element parent properties */
+/** An HTML Element parent properties */
 export type HTMLElementParentProps = 'offsetParent' | 'parentElement' | 'parentNode';
 
-/** A HTML Element with DOM element parent */
+/** An HTML Element with DOM element parent */
 export type HTMLChildElement = Omit<HTMLElement, HTMLElementParentProps> & {
 	[K in HTMLElementParentProps]: NonNullable<HTMLElement[K]>;
 };
 
 /**
- * Is the given object a HTML element child of a DOM element
+ * Is the given object an HTML element child of a DOM element
+ *
+ * @summary Check whether a value is an HTML element with a parent.
  *
  * @param obj - The object to check
  * @returns Is it a child HTMLElement or not

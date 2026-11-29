@@ -11,7 +11,7 @@ export type AttributeMapping = Record<string, string | true> & {
 export type SelectorParsing = {
 	/** Current tag name */
 	tagName: string;
-	/** Record of the tags final attributes */
+	/** Record of the tag's final attributes */
 	attributes: Record<string, string>;
 	/** List of attributes on the tag */
 	attributeList: string[];
@@ -94,7 +94,9 @@ function convertMappingToAttributes(tagName: string, mapping: AttributeMapping) 
 }
 
 /**
- * Parses CSS a selector string into a structured object
+ * Parses a CSS selector string into a structured object
+ *
+ * @summary Parse a CSS selector into its tag, attributes and classes.
  *
  * Class names and IDs can be Tailwind like (`md:hidden`, `-ml-2`, `w-1/2`, `p-0.5`,
  * `bg-[#fff]`, `[&>div]:flex`) or CSS escaped (`md\:hidden`).

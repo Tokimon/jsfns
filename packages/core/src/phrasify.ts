@@ -3,6 +3,8 @@ import { toWords } from './toWords.js';
 /**
  * Transform a string into a space separated phrase
  *
+ * @summary Convert a string into a space-separated phrase.
+ *
  * @param input - The string to transform
  *
  * @returns The transformed phrase or word

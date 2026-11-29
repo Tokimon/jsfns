@@ -4,6 +4,8 @@ import { toDOM } from './toDOM.js';
 /**
  * Creates an element from a given CSS selector (restricted to only one element)
  *
+ * @summary Create a DOM element from a CSS selector.
+ *
  * @param selector - The CSS selector to convert
  * @returns The created element
  *

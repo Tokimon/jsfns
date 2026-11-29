@@ -2,6 +2,8 @@ let _cache = new WeakMap<Node, Record<string, unknown | undefined>>();
 
 /**
  * Resets ALL local data cache
+ *
+ * @summary Clear the entire element data cache.
  */
 export function resetCache() {
 	_cache = new WeakMap();
@@ -12,6 +14,8 @@ export function resetCache() {
  * - `data` = `undefined`: Return the stored data for the given key
  * - `data` = `null`: Remove the stored data for the given key
  * - `key` = `undefined`: return the entire data object
+ *
+ * @summary Get, set, or remove data associated with an element.
  *
  * @param elm - Element to link the data to
  * @param key - Data key

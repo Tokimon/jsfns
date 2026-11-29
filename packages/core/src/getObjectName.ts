@@ -1,6 +1,8 @@
 /**
  * Get the internal type name of a value via `Object.prototype.toString`.
  *
+ * @summary Get the internal type name of a value.
+ *
  * @param obj - The object to get the name of
  * @returns The internal type name (e.g. `'Map'`, `'RegExp'`, `'Array'`)
  *

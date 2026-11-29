@@ -1,6 +1,8 @@
 /**
  * Clamp a number to a certain range defined by a minimum and a maximum
  *
+ * @summary Clamp a number between a minimum and a maximum.
+ *
  * @param min - Lower limit
  * @param value - The number to clamp
  * @param max - Upper limit

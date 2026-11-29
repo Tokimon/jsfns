@@ -1,6 +1,8 @@
 /**
  * Is the given argument of type String
  *
+ * @summary Check whether a value is a string.
+ *
  * @param x - Argument to test
  *
  * @returns Whether the argument is a string or not

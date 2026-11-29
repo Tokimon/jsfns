@@ -4,9 +4,11 @@ import { isFunction } from './isFunction.js';
  * Determine if the given argument is a Generator object.
  * (A generator is the one created when calling a generator function)
  *
+ * @summary Check whether a value is a Generator-like object.
+ *
  * @param x - Argument to test
  *
- * @returns Whether the argument a Generator like function or not
+ * @returns Whether the argument is a Generator like function or not
  *
  * @example
  * ```ts
@@ -28,6 +30,8 @@ export function isGeneratorLike(x: unknown): x is Generator {
 /**
  * Determine if the given argument is a Generator Function
  *
+ * @summary Check whether a value is a Generator function.
+ *
  * @example
  * ```ts
  * function* gen() {}
@@ -37,7 +41,7 @@ export function isGeneratorLike(x: unknown): x is Generator {
  * ```
  *
  * @param x - Argument to test
- * @returns Whether the argument a Generator or not
+ * @returns Whether the argument is a Generator or not
  */
 export function isGenerator(x: unknown): x is GeneratorFunction {
 	if (!x?.constructor) return false;

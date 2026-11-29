@@ -3,6 +3,8 @@ import { invisible } from './invisible.js';
 /**
  * Test if a given DOM element is visible.
  *
+ * @summary Test whether an element is visible.
+ *
  * @param elm - DOM element to test
  * @returns Is the element visible for the user
  *

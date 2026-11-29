@@ -1,6 +1,8 @@
 /**
  * Removes and returns an entry from a given array, at a designated index position.
  *
+ * @summary Remove and return an entry from an array at a given index, without mutating the array.
+ *
  * @param list - The Array to remove the item from
  * @param index - At what index to remove from
  * @typeParam T - The inferred tuple/array type of the given list
@@ -24,6 +26,8 @@ export function popAtIndexPure<T>(list: T[], index: number): [T | undefined, T[]
  * @remarks
  *
  * This is not a pure function and will alter the given array internally
+ *
+ * @summary Remove and return an entry from an array at a given index, mutating the array.
  *
  * @param list - The Array to remove the item from
  * @param index - At what index to remove from

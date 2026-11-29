@@ -1,6 +1,8 @@
 /**
  * Toggles (add/remove) one or multiple class names on a DOM element
  *
+ * @summary Toggle one or more class names on an element.
+ *
  * @param elm - DOM element to toggle class names from
  * @param classNames - Class names to toggle
  * @param force - Force to add/remove the given class names (true = add, false = remove)

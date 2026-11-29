@@ -2,7 +2,9 @@ import { isNumber } from './isNumber.js';
 import { isString } from './isString.js';
 
 /**
- * Is the given argument is a finite numeric value (number as string or number directly) or not.
+ * Is the given argument a finite numeric value (number as string or number directly) or not.
+ *
+ * @summary Check whether a value is numeric.
  *
  * @param x - Argument to test
  *

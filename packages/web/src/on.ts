@@ -9,7 +9,7 @@ import type { ActualEvent, EventHandler, EventName } from './types.js';
 export type OnOptions<E extends EventName = EventName> = AddEventListenerOptions & {
 	/**
 	 * A method that returns true when the event should trigger
-	 * Combined with `once`, it will only remove the handler when `when()` resolves to true)
+	 * Combined with `once`, it will only remove the handler when `when()` resolves to true
 	 */
 	when?: (event: ActualEvent<E>) => boolean;
 
@@ -67,6 +67,8 @@ function onOptionsHandler<E extends EventName = EventName>(
 /**
  * Bind an event handler for one or more event names on a given DOM element.
  *
+ * @summary Bind an event handler to a given element.
+ *
  * @param elm - DOM element to bind the event to
  * @param eventNames - Event names to bind the handler to
  * @param handler - Handler to bind to the event
@@ -122,6 +124,8 @@ function on<T extends EventTarget, E extends EventName>(
 
 /**
  * Bind an event handler for one or more event names on `document`.
+ *
+ * @summary Bind an event handler to `document`.
  *
  * @param eventNames - Event names to bind the handler to
  * @param handler - Handler to bind to the event

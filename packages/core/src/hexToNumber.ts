@@ -1,11 +1,13 @@
 /**
  * Convert Hexadecimal into a number (eg. b4 => 180)
  *
+ * @summary Convert a hexadecimal string to a number.
+ *
  * @param hex - Hex code to parse
  *
  * @returns Numeric representation of the hex code or `NaN` if it could not be parsed correctly to a number
  *
- * @remarks Passing in numeric strings works and gives returns the number as parse with radix 16
+ * @remarks Passing in numeric strings works and returns the number as parsed with radix 16
  *
  * @example
  * ```ts

@@ -4,6 +4,8 @@ import { toWords } from './toWords.js';
  * Transform phrase into a dashed phrase
  * (eg. 'camelCase' -> 'camel-case' or 'spaced phrase' -> 'spaced-phrase')
  *
+ * @summary Convert a string to kebab-case.
+ *
  * @param str - String to transform
  *
  * @returns The string with spaces replaced by a dash (-)

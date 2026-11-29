@@ -18,9 +18,11 @@ export type PositionIndicator = {
 /**
  * Determines whether the element is in the area of the viewport or not.
  *
+ * @summary Check whether an element is within the viewport.
+ *
  * @param elm - DOM element to test
  * @param threshold - The distance to the edge of the viewport before
- *                    the element is no longer inside in the viewport area,
+ *                    the element is no longer inside the viewport area,
  *                    in pixels
  *
  * @returns An object with indications of where the element is compared to the viewport area

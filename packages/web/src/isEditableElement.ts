@@ -30,8 +30,9 @@ const nonEditableInputTypes = new Set([
  *   not typed)
  * - Anything that is not an `HTMLElement` is never editable
  *
- * @param obj - The object to test
+ * @summary Is the given object an element with editable content
  *
+ * @param obj - The object to test
  * @returns Whether the object is an editable element or not
  *
  * @example

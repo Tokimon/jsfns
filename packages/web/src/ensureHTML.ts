@@ -2,7 +2,9 @@ import { selectorToHTML } from './selectorToHTML.js';
 
 /**
  * Parses a string to see if it is already HTML otherwise it assumes
- * is a selector and parses it to HTML
+ * it is a selector and parses it to HTML
+ *
+ * @summary Ensure a string is HTML, converting it from a selector if needed.
  *
  * @param htmlOrSelector - The string to parse
  *
