@@ -1,9 +1,11 @@
 /**
  * Is the given argument a Function
  *
+ * @summary Check whether a value is a function.
+ *
  * @param x - Argument to test
  *
- * @returns Whether the argument a Function or not
+ * @returns Whether the argument is a Function or not
  *
  * @example
  * ```ts

@@ -1,6 +1,8 @@
 /**
  * Generates a unique numeric hash (DJB2) code from a string
  *
+ * @summary Generate a numeric DJB2 hash code from a string.
+ *
  * @param str - String to generate hash code from
  *
  * @returns Hash code
@@ -23,6 +25,8 @@ export function hashCode(str: string): number {
 
 /**
  * Generates a unique hash (DJB2) string from a string
+ *
+ * @summary Generate a DJB2 hash string from a string.
  *
  * @example
  * ```ts

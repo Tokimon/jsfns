@@ -8,6 +8,8 @@ import { viewport } from './viewport.js';
  * Find the size of a DOM element, document or window excluding borders, margins and padding
  * (Getting the size of the viewport if `document` or `window` is given)
  *
+ * @summary Get an element's content-box size, excluding borders, margins, and padding.
+ *
  * @param element - The DOM element (or window) to find the size of
  * @returns Object describing width and height of the element
  *

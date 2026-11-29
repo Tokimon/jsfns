@@ -3,6 +3,8 @@ import { isDOMNode } from './isDOMNode.js';
 /**
  * Is the given object a DOM element node and optionally of a given type
  *
+ * @summary Check whether a value is a DOM element.
+ *
  * @param obj - The object to check
  * @returns Is it a DOM element node or not and optionally of the right type
  *

@@ -2,6 +2,8 @@
  * Verifies and corrects Dates where the month could accidentally have skipped into the
  * next month because the date is out of bounds by the month changed to.
  *
+ * @summary Correct a date that rolled into the wrong month during a month change.
+ *
  * @param from - Date going from
  * @param to - Date going to
  *
@@ -15,7 +17,7 @@
  *
  * // Normally you would expect "newDate" month to be February, but since the date
  * // of the previous date was 31 and february max date is 28 (or 29), the actual
- * // "newDate" is "Match 3rd 2017" (or 2nd). Using this function keeps it at "February 28 2017"
+ * // "newDate" is "March 3rd 2017" (or 2nd). Using this function keeps it at "February 28 2017"
  *
  * safeDateChange(date, newDate);
  *

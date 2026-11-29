@@ -26,7 +26,7 @@ export type NotFirst<T extends Array<unknown>> = T extends [arg0: T[0], ...rest:
 export type Maybe<T> = T | null | undefined;
 
 /**
- * A generic wrapper for a arecord with string only keys
+ * A generic wrapper for a record with string only keys
  *
  * @typeParam T - The type of the record's values
  */

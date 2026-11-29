@@ -1,6 +1,8 @@
 /**
  * Convert HTML into DOM node(s)
  *
+ * @summary Convert an HTML string into DOM nodes.
+ *
  * @param html - HTML string to transform into nodes
  * @returns DOM elements that the HTML represented
  *

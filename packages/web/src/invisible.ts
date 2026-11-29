@@ -9,6 +9,8 @@ import { hidden } from './hidden.js';
  * - No width or no height
  * - opacity: 0
  *
+ * @summary Check whether an element is invisible.
+ *
  * @param elm - DOM element to test
  * @returns Is the element invisible
  *

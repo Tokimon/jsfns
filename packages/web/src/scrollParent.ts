@@ -22,6 +22,8 @@ function getScrollParent(elm: Element, noStaticParent: boolean) {
 /**
  * Get the parent element that has scrolling
  *
+ * @summary Find the closest scrollable ancestor of an element.
+ *
  * @param elm - The element whose scroll parent is determined
  * @returns The scroll parent or the viewport
  *

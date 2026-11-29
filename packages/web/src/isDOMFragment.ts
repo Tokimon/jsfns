@@ -3,6 +3,8 @@ import { isDOMNode } from './isDOMNode.js';
 /**
  * Is the given object a Document Fragment
  *
+ * @summary Check whether a value is a Document Fragment.
+ *
  * @param obj - The object to check
  * @returns Is it a Document Fragment or not
  *

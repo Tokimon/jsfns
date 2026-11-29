@@ -3,10 +3,12 @@ import { isWindow } from './isWindow.js';
 import type { GeneralWindow } from './types.js';
 
 /**
- * Determines the relevant owner `document` object from a give node
+ * Determines the relevant owner `document` object from a given node
+ *
+ * @summary Get the owner document of a node, document, or window.
  *
  * @param node - The node to determine the document from
- * @returns The owner document (if can be determined)
+ * @returns The owner document (if it can be determined)
  *
  * @example
  *

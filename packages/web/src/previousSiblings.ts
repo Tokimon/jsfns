@@ -3,6 +3,8 @@ import { isDOMChildNode } from './isDOMChildNode.js';
 /**
  * Get all sibling elements before a given DOM element in the structure
  *
+ * @summary Get all preceding sibling elements of an element.
+ *
  * @param elm - DOM element to find siblings of
  * @returns Collection of sibling elements
  *

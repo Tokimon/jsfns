@@ -24,6 +24,8 @@ export type FuzzySearchOptions = {
  *
  * The `searchWord` is split into an exact prefix, a fuzzy middle and an exact suffix.
  *
+ * @summary Check whether a search word's characters can be fuzzily matched in an input.
+ *
  * @param input - Word or phrase to search in
  * @param searchWord - The word to find at the start of the `input`
  * @returns if the `searchWord` was found in the `input` or not

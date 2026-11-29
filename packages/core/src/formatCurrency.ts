@@ -1,6 +1,6 @@
 import { type FormatNumberSettings, formatNumber } from './formatNumber.js';
 
-/** Method to format a given number according the currency formatter template */
+/** Method to format a given number according to the currency formatter template */
 export type CurrencyFormatter = (num: number) => string;
 
 const thousandRegExp = /^(\D*)1(\D*)000(\D*)(\d*)(\D*)$/;
@@ -11,6 +11,8 @@ const thousandRegExp = /^(\D*)1(\D*)000(\D*)(\d*)(\D*)$/;
  * The template string should be the number 1000 described with before and after
  * symbols (no numbers), a thousand separator and a decimal separator followed by
  * the number of decimals defined with zeroes: `[before]1[thou.]000[dec.]00[after] -> $ 1,000.00`
+ *
+ * @summary Create a function that formats numbers as currency.
  *
  * @param thousandTemplate - The template for how to format a number, takes an example of 1000 in the desired currency (eg. '1.000,00 €')
  *

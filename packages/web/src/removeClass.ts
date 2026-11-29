@@ -1,7 +1,9 @@
 /**
  * Remove one or multiple class names from a DOM element
  *
- * @param elm - HTML ELement to remove class names from
+ * @summary Remove one or more class names from an element.
+ *
+ * @param elm - HTML Element to remove class names from
  * @param classNames - Class names to remove
  * @returns Returns element given in 'elm'
  *

@@ -1,7 +1,9 @@
 import { popAtIndex, popAtIndexPure } from './popAtIndex.js';
 
 /**
- * Find, removes and returns an entry from a given array
+ * Finds, removes and returns an entry from a given array
+ *
+ * @summary Find, remove, and return an entry from an array, without mutating the array.
  *
  * @param list - The Array to remove the item from
  * @param find - The method to find the item in the array
@@ -20,11 +22,13 @@ export function popItemPure<T>(list: T[], find: Parameters<T[]['findIndex']>[0])
 }
 
 /**
- * Find, removes and returns an entry from a given array
+ * Finds, removes and returns an entry from a given array
  *
  * @remarks
  *
  * This is not a pure function and will alter the given array internally
+ *
+ * @summary Find, remove, and return an entry from an array, mutating the array.
  *
  * @param list - The Array to remove the item from
  * @param find - The method to find the item in the array

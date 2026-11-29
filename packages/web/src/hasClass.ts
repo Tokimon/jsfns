@@ -1,10 +1,12 @@
 /**
- * Does all (or any) of the listed class names exist in the DOM elements list of class names
+ * Do all (or any) of the listed class names exist in the DOM element's list of class names
+ *
+ * @summary Check whether an element has all or any of the given class names.
  *
  * @param elm - DOM element to test
  * @param classNames - Class names to test
- * @param any - Test if at least one class name exist
- * @returns All/any class names listed were found in the elements list of class names
+ * @param any - Test if at least one class name exists
+ * @returns All/any class names listed were found in the element's list of class names
  *
  * @example
  *
@@ -30,11 +32,13 @@ export function hasClass(
 export default hasClass;
 
 /**
- * Does any of the listed class names exist in the DOM elements list of class names
+ * Do any of the listed class names exist in the DOM element's list of class names
+ *
+ * @summary Check whether an element has any of the given class names.
  *
  * @param elm - DOM element to test
  * @param classNames - Class names to test
- * @returns At least one of the class names listed were found in the elements list of class names
+ * @returns At least one of the class names listed were found in the element's list of class names
  *
  * @example
  *
@@ -48,11 +52,13 @@ export function hasAnyClass(elm: Element, classNames: string | string[]): boolea
 }
 
 /**
- * Does all of the listed class names exist in the DOM elements list of class names
+ * Do all of the listed class names exist in the DOM element's list of class names
+ *
+ * @summary Check whether an element has all of the given class names.
  *
  * @param elm - DOM element to test
  * @param classNames - Class names to test
- * @returns All of the class names listed were found in the elements list of class names
+ * @returns All of the class names listed were found in the element's list of class names
  *
  * @example
  *

@@ -1,9 +1,11 @@
 /**
- * Is the given argument is a finite Number
+ * Is the given argument a finite Number
+ *
+ * @summary Check whether a value is a finite number.
  *
  * @param x - Argument to test
  *
- * @returns Whether the argument a finite number or not
+ * @returns Whether the argument is a finite number or not
  *
  * @example
  * ```ts

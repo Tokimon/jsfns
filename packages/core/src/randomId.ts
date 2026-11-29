@@ -1,6 +1,8 @@
 /**
  * Generate a random id of designated length
  *
+ * @summary Generate a random id of a given length.
+ *
  * @param length - The desired length of the id (minimum 2)
  * @returns A random generated id of a specified length
  *

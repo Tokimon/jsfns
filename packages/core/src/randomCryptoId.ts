@@ -1,12 +1,14 @@
 /**
- * Generate a random id of designated length - using cryptographic secure random numbers,
+ * Generate a random id of designated length - using cryptographically secure random numbers,
  * so it is a bit slower than `randomId`
+ *
+ * @summary Generate a cryptographically secure random id of a given length.
  *
  * @remarks
  *
  * This method differs from `crypto.randomUUID()` in the way that it can be of any specified length
  * and doesn't contain any "-".
- * The methods would be slightly slower than `randomId` since it is using `crypto.getRandomValues()`,
+ * The method would be slightly slower than `randomId` since it is using `crypto.getRandomValues()`,
  * but it is a more secure method.
  *
  * @param length - The desired length of the id (minimum 2)

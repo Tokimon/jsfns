@@ -28,6 +28,8 @@ function findBySpecializedMethod<T extends HTMLElement>(elm: Args[0], query: str
  * the appropriate `findByXX` function. This should be faster than just running querySelector(All)
  * to find elements.
  *
+ * @summary Find elements by selector, using the fastest matching DOM method.
+ *
  * @param selector - The selector to use
  * @typeParam T - The inferred HTMLElement type of the found element(s)
  * @returns List of found DOM elements
@@ -48,6 +50,8 @@ function find<T extends HTMLElement>(selector: Args[1]): T | T[] | null;
  * Find elements by a given selector from a given element. The selector will be lightly analyzed to determine
  * the appropriate `findByXX` function. This should be faster than just running querySelector(All)
  * to find elements.
+ *
+ * @summary Find elements by selector from a given element, using the fastest matching DOM method.
  *
  * @param elm - The DOM element to start the search from
  * @param selector - The selector to use

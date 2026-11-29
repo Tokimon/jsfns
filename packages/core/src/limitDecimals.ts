@@ -24,9 +24,11 @@ function parseMinMax(decimalCount: string) {
  *
  * Char | Description
  * ----- | -------------
- * **>n** | Minimum number of decimals, if the current number of decimals are shorter than the defined length, extra 0 (zeros) will be added.
+ * **>n** | Minimum number of decimals, if the current number of decimals is shorter than the defined length, extra 0 (zeros) will be added.
  * **<n** | Maximum number of decimals, longer decimals will be rounded and shortened down to this number.
  * **n** | Match this exact number of decimals, rounding longer decimals and adding extra 0 (zeroes) to shorter ones.
+ *
+ * @summary Limit or pad a number's decimals to a specified length.
  *
  * @param num - Number to limit the decimals on
  * @param decimalCount - Setting for how to handle the decimals

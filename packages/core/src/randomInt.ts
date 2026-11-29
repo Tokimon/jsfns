@@ -8,6 +8,8 @@ const range = (num: number, num2: number): number => {
 /**
  * Returns a random integer from a base number or range of numbers
  *
+ * @summary Generate a random integer within a given range.
+ *
  * @param min - The minimum number to generate
  * @param max - The maximum number to generate
  *
@@ -22,6 +24,8 @@ function randomInt(min: number, max: number): number;
 
 /**
  * Returns a random integer from a base number or range of numbers
+ *
+ * @summary Generate a random integer up to a given maximum.
  *
  * @param max - The maximum number to generate
  *

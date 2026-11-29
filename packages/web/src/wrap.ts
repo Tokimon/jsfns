@@ -10,6 +10,8 @@ function findEmptyElm(elm: Element): Element {
  * Wrap a given element in a DOM element, or in one created from a CSS selector (or from plain HTML)
  * (not possible when `elm` has no parent, e.g. it is detached or is the root `<html>` element)
  *
+ * @summary Wrap an element with another element
+ *
  * @param elm - The DOM element to wrap
  * @param wrapping - The DOM element to wrap `elm` with, or HTML (or a CSS selector) describing the element to create and wrap `elm` with
  * @returns The given wrapping element, or the created one with its type inferred from the leading
@@ -28,6 +30,8 @@ function wrap<T extends Element | string>(elm: Element, wrapping: T): InsertResu
 /**
  * Create an element from a CSS selector (or from plain HTML) and wrap a given element with it,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
+ *
+ * @summary Wrap a given element with an element created from a CSS selector
  *
  * @param elm - The DOM element to wrap
  * @param wrapping - HTML (or a CSS selector) describing the element to create and wrap `elm` with

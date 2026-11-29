@@ -21,6 +21,8 @@ export type ScrollInfo = {
 /**
  * Gather the current scroll position information of a DOM element or the window
  *
+ * @summary Get the current scroll position info of an element or window.
+ *
  * @param elm - The element to find the scrolling position from
  * @returns The scroll information
  *

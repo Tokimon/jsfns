@@ -11,6 +11,8 @@ export type TruncateSettings = {
 /**
  * Limits a string to a given number of characters and adds '...' in the end
  *
+ * @summary Truncate a string to a maximum length.
+ *
  * @param str - String to truncate
  * @param settings - Settings to use with the truncation
  *

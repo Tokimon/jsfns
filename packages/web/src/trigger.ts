@@ -13,6 +13,8 @@ const customEvent = (name: string, data?: unknown) => {
 /**
  * Trigger one or more events on a given DOM element.
  *
+ * @summary Trigger one or more events on an element.
+ *
  * @param elm - DOM element to trigger the event on
  * @param eventNames - Event names to trigger
  * @param data - Extra data to add to the triggered event
@@ -29,6 +31,8 @@ function trigger<T extends EventTarget>(elm: T, eventNames: string | string[], d
 
 /**
  * Trigger one or more events on Document.
+ *
+ * @summary Trigger one or more events on the document.
  *
  * @param eventNames - Event names to trigger
  * @param data - Extra data to add to the triggered event

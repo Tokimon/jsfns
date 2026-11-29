@@ -6,6 +6,8 @@ export type PascalCaseSettings = Omit<CamelCaseSettings, 'upper'>;
 /**
  * Transform a string into a PascalCased word (eg. 'pascal case' -> 'PascalCase')
  *
+ * @summary Convert a string to PascalCase.
+ *
  * @param input - The string to format
  * @param settings - The settings for the transform
  *

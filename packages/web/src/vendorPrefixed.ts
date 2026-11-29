@@ -66,8 +66,10 @@ export type VendorPrefixing = [
 /**
  * Add vendor prefixes to a string
  *
+ * @summary Generate all vendor-prefixed variants of a property name.
+ *
  * @param str - String to add vendor prefixes to
- * @returns Array of the various vendor vendorPrefixed versions of the string
+ * @returns Array of the various vendor prefixed versions of the string
  *
  * @example
  *

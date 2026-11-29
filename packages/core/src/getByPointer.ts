@@ -11,12 +11,14 @@ const failure: FailedPathResolution = { success: false, value: null };
  * Returns `{ success, value }`: use `success` to tell a missing path from a stored `null`
  * or `undefined`.
  *
+ * @summary Read a value from an object or array using a JSON Pointer
+ *
  * @typeParam T - Type of the found value. Not inferred, and not checked at runtime.
  *
  * @param input - The object or array to read from
  * @param pointer - A JSON Pointer (`'/a/b/0'`). `~1` is unescaped to `/` and `~0` to `~`.
  *
- * @returns An indication of wether the path found its target or not as well as the final value (or null if not).
+ * @returns An indication of whether the path found its target or not as well as the final value (or null if not).
  *
  * @remarks
  * - A pointer that doesn't start with `/` (including the empty string) fails.

@@ -2,7 +2,9 @@ import { getCurrentDocument } from './getCurrentDocument.js';
 import { isDOMNode } from './isDOMNode.js';
 
 /**
- * Is the given object root node of the DOM (eg `<html>` for HTML documents og `<svg>` for SVG documents)
+ * Is the given object the root node of the DOM (eg. `<html>` for HTML documents or `<svg>` for SVG documents)
+ *
+ * @summary Check whether a value is the root node of the DOM.
  *
  * @param obj - The object to check
  * @returns Is it the root node of the DOM or not

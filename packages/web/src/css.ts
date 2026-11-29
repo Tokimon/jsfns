@@ -112,6 +112,8 @@ function handleMultipleValues(
 /**
  * Get the computed styling of a DOM element.
  *
+ * @summary Get all computed styles of an element.
+ *
  * @param elm - DOM element to set the style of
  * @returns All styling on the element
  *
@@ -126,6 +128,8 @@ function css(elm: HTMLElement): CSSStyleDeclaration;
 /**
  * Gets a given inline style property on a DOM element.
  * Return values that are pure numbers or pixel values will be converted to pure number first
+ *
+ * @summary Get a single computed style property value of an element.
  *
  * @param elm - DOM element to get/set the style on
  * @param property - Style property name
@@ -147,6 +151,8 @@ function css(elm: HTMLElement, property: string): string | number | null;
  * - `null` as value, removes the given property
  * - `!important` in the value will be parsed and set correctly (eg. font-size: 15px !important)
  *
+ * @summary Set multiple inline style properties on an element.
+ *
  * @param elm - DOM element to set the style on
  * @param styles - Styling to set on the element
  * @returns All styling on the element
@@ -165,6 +171,8 @@ function css(elm: HTMLElement, styles: CSSStyleProperties): CSSStyleDeclaration;
  * Notes on values:
  * - `null` removes the given property
  * - `!important` added to the value, it will be parsed and set correctly
+ *
+ * @summary Set a single inline style property on an element.
  *
  * @param elm - DOM element to get/set the style on
  * @param property - Style property name

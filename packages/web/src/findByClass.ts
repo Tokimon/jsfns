@@ -8,6 +8,8 @@ type Args = [elm: Maybe<Document | HTMLElement>, classNames: string | string[]];
  * Finds DOM elements with a given class name.
  * Separate multiple selectors by comma. Separate multiple class names by space.
  *
+ * @summary Find elements by class name.
+ *
  * @param classNames - Class name(s) to find elements by
  * @typeParam T - The inferred HTMLElement type of the found element(s)
  * @returns List of found DOM elements
@@ -25,6 +27,8 @@ function findByClass<T extends HTMLElement>(classNames: Args[1]): T[];
 /**
  * Finds DOM elements with a given class name from a given element.
  * Separate multiple selectors by comma. Separate multiple class names by space.
+ *
+ * @summary Find elements by class name from a given element.
  *
  * @param elm - The DOM element to start the search from
  * @param classNames - Class name(s) to find elements by

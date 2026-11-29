@@ -7,6 +7,8 @@ import type { InsertResult } from './types.js';
  * Prepend a DOM node to the beginning of `document.body`, or create an element from a CSS selector
  * (or from plain HTML) and prepend that instead
  *
+ * @summary Prepend a DOM node to `document.body`,
+ *
  * @param insertElm - The DOM node to prepend, or HTML (or a CSS selector) describing the element to create and prepend
  * @returns The given node, or the created element with its type inferred from the leading tag name
  * (or `HTMLDivElement` when there is none) - see {@link InsertResult}
@@ -26,6 +28,8 @@ function prepend<T extends Node | string>(insertElm: T): InsertResult<T> | null;
  * Create an element from a CSS selector (or from plain HTML) and prepend it to the beginning of `document.body`,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
  *
+ * @summary Prepend an element created from a CSS selector to `document.body`
+ *
  * @param insertElm - HTML (or a CSS selector) describing the element to create and prepend
  * @returns The created element, typed as given
  *
@@ -40,6 +44,8 @@ function prepend<E extends Element>(insertElm: string): E | null;
 /**
  * Prepend a DOM node to the beginning of a given DOM element, or create an element from a CSS
  * selector (or from plain HTML) and prepend that instead
+ *
+ * @summary Prepend a DOM node to a given DOM element
  *
  * @param root - The DOM element to prepend to
  * @param insertElm - The DOM node to prepend, or HTML (or a CSS selector) describing the element to create and prepend
@@ -64,6 +70,8 @@ function prepend<R extends Element, T extends Node | string>(
 /**
  * Create an element from a CSS selector (or from plain HTML) and prepend it to the beginning of a given DOM element,
  * with an explicit type for the rare case where {@link InsertResult}'s inference isn't accurate
+ *
+ * @summary Prepend an element created from a CSS selector to a given DOM element
  *
  * @param root - The DOM element to prepend to
  * @param insertElm - HTML (or a CSS selector) describing the element to create and prepend

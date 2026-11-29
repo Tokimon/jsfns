@@ -7,6 +7,8 @@ import { viewport } from './viewport.js';
  * Find the size of a DOM element, document or window including borders.
  * (Getting the size of the viewport if `document` is given)
  *
+ * @summary Find the outer size of an element, document, or window.
+ *
  * @param element - The DOM element (or window) to find the size of
  * @returns Object describing width and height of the element
  *

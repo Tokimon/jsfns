@@ -3,6 +3,8 @@ import { randomInt } from './randomInt.js';
 /**
  * Generate a random RGB color
  *
+ * @summary Generate a random RGB color.
+ *
  * @returns An Array with random R G B values
  *
  * @example

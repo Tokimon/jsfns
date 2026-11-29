@@ -9,6 +9,8 @@ const hexStr = (color: number) => numberToHex(clamp(0, color, 255));
 /**
  * Converts an Array of R G B (A) colors into a hex color.
  *
+ * @summary Convert an RGB(A) color array to a hex string.
+ *
  * @param rgb - The R G B (A) color represented as an array
  *
  * @returns A Hex representation of the given color
@@ -26,6 +28,8 @@ function RGBToHex(rgb: RGBTuple): string;
 /**
  * Converts R G B (A) color arguments into a hex color.
  *
+ * @summary Convert RGB(A) color arguments to a hex string.
+ *
  * @param r - Red color
  * @param g - Green color
  * @param b - Blue color
@@ -36,7 +40,7 @@ function RGBToHex(rgb: RGBTuple): string;
  * @example
  * ```ts
  * // RGB as arguments
- * RGBToHex( 123, 123, 123 ) // --> #7b7b7b80
+ * RGBToHex( 123, 123, 123 ) // --> #7b7b7b
  *
  * // With alpha channel
  * RGBToHex( 123, 123, 123, 0.5 ) // --> #7b7b7b80

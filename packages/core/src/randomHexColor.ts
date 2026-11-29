@@ -4,6 +4,8 @@ import { randomRGBColor } from './randomRGBColor.js';
 /**
  * Generate a random HEX color
  *
+ * @summary Generate a random hex color.
+ *
  * @returns A random hex color
  *
  * @example

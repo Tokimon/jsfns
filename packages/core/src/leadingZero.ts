@@ -1,6 +1,8 @@
 /**
  * Makes sure a given number is a certain length and fills excess space with zeroes (0)
  *
+ * @summary Pad a number with leading zeroes to a minimum length.
+ *
  * @param num - Number to add leading zeroes to
  * @param len - minimum length of the returned string
  *

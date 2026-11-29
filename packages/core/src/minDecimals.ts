@@ -4,6 +4,8 @@ import { toSafeFractionDigits } from './toSafeFractionDigits.js';
  * Pads a number with trailing zeroes so it has at least a given number of
  * decimals, without truncating any decimals it already has beyond that.
  *
+ * @summary Pad a number's decimals to a minimum length without truncating existing ones.
+ *
  * @param num - Number to pad
  * @param decimals - Minimum number of decimals the result should have
  *

@@ -12,6 +12,8 @@ type Args<E extends EventName = EventName> = [
 /**
  * Remove an event handler for one or more event names from a given DOM element.
  *
+ * @summary Remove an event handler from a given element.
+ *
  * @param elm - DOM element to remove the event from
  * @param eventNames - Event names to remove the handler from
  * @param handler - Handler to remove from the event
@@ -37,11 +39,13 @@ function off<T extends EventTarget, E extends EventName>(
 /**
  * Remove an event handler for one or more event names from `document`
  *
+ * @summary Remove an event handler from `document`.
+ *
  * @param eventNames - Event names to remove the handler from
  * @param handler - Handler to remove from the event
  * @param options - Options to pass to the 'removeEventListener'
  * @typeParam E - The inferred event name(s)
- * @return document
+ * @returns `document`
  *
  * @example
  *

@@ -21,6 +21,8 @@ const defaultSettings: FormatNumberSettings = {
  * Formats a number with defined thousand and decimal separator, and a decimal limit
  * (see {@link limitDecimals} for details on `decimalCount`)
  *
+ * @summary Format a number with custom thousand/decimal separators.
+ *
  * @param num - Number to format
  * @param settings - Settings for the number formatting
  *

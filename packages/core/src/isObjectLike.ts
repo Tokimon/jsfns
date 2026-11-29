@@ -1,9 +1,11 @@
 /**
- * Is the given argument of type of `object` and not `null`
+ * Is the given argument of type `object` and not `null`
+ *
+ * @summary Check whether a value is an object (including arrays) and not null.
  *
  * @param x - Argument to test
  *
- * @returns Whether the argument a plain object or not
+ * @returns Whether the argument is a plain object or not
  *
  * @example
  * ```ts

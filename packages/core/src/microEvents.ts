@@ -67,6 +67,8 @@ export type MicroEvents<TEvents extends Dictionary> = {
  * Create a simple, environment-agnostic event bus. Create it once and use that single
  * instance to subscribe to and trigger typed events, without binding to any other source.
  *
+ * @summary A simple, environment-agnostic, typed event bus.
+ *
  * @typeParam TEvents - A dictionary mapping event names to the type of data they carry
  *
  * @example

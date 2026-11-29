@@ -5,6 +5,8 @@ import { isDOMChildNode } from './isDOMChildNode.js';
 /**
  * Replace a given DOM element with another DOM element or plain HTML string
  *
+ * @summary Replace an element with another element or HTML string.
+ *
  * @param elm - DOM element to replace
  * @param replacement - DOM element or plain HTML string to replace {elm}
  * @returns The value given in `elm`

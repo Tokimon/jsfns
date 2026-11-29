@@ -1,6 +1,8 @@
 /**
  * Copies a given event and optionally changes the `currentTarget`
  *
+ * @summary Copy an event and optionally override its currentTarget.
+ *
  * @param event - The event to copy
  * @param currentTarget - Element to define as currentTarget (falls back to the event currentTarget if not defined)
  * @typeParam T - The inferred type of the given event
