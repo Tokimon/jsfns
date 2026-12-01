@@ -25,8 +25,22 @@ jobs:
       - name: Run ${{ matrix.check }}
         run: bun run --filter @jsfns/${{ matrix.package }} ${{ matrix.command || matrix.check }}
 
+  changeset:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: ./.github/setup-node-bun
+
+      # Fails if a package changed without a changeset. For changes that need no release, run `bunx changeset add --empty`
+      - name: Require changeset
+        run: bunx changeset status --since=origin/${{ github.base_ref }}
+
   validate:
-    needs: checks
+    needs: [checks, changeset]
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') }}
     runs-on: ubuntu-latest
     steps:
       - run: echo "All checks passed"
