@@ -15,8 +15,9 @@
  * ```
  */
 export function uniqueArray<T>(arr: ArrayLike<T> | Iterable<T>): T[] {
-	const a = !Array.isArray(arr) ? Array.from(arr) : arr;
-	return Array.from<T>(new Set(a));
+	// Set accepts any iterable directly; only plain ArrayLikes ({ length, 0: … }) need converting first
+	const items = Symbol.iterator in Object(arr) ? (arr as Iterable<T>) : Array.from(arr);
+	return Array.from(new Set(items));
 }
 
 export default uniqueArray;

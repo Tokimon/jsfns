@@ -54,4 +54,8 @@ describe('"uniqueArray"', () => {
 			expect(uniqueArray(arr)).toEqual(result);
 		});
 	});
+
+	it('Plain ArrayLike (not iterable)', () => {
+		expect(uniqueArray({ length: 4, 0: 'a', 1: 'b', 2: 'a', 3: 'c' })).toEqual(['a', 'b', 'c']);
+	});
 });
