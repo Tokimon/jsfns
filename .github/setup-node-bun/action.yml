@@ -1,17 +1,10 @@
 name: "Setup Node + Bun"
 description: "Sets up latest Bun (install) and Node (npm publish/registry auth)"
 
-inputs:
-  fetch-depth:
-    description: "Number of commits to fetch. 0 for full history."
-    default: "1"
-
+# Callers must run actions/checkout first (a local action can't load before the repo is checked out)
 runs:
   using: "composite"
   steps:
-    - uses: actions/checkout@v6
-      with:
-        fetch-depth: ${{ inputs.fetch-depth }}
     - uses: oven-sh/setup-bun@v2
       with:
         bun-version: latest
