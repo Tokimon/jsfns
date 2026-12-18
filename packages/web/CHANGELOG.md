@@ -1,5 +1,39 @@
 # @jsfns/web
 
+## 4.0.0
+
+### Major Changes
+
+- 29f3261: - **BREAKING:** `position` is replaced by `positionAbsolute` (relative to the document), `positionRelative` (relative to the offset parent) and the new `positionRelativeTo` (relative to another element). Each returns a plain `Position`, so the `PositionData` type and its `relative` property are gone
+  - **BREAKING:** `elmIndex` is renamed to `nodeIndex`. It accepts any value (returns `-1` if it isn't a child node) and now counts all sibling nodes, including text and comment nodes, not only elements
+
+### Minor Changes
+
+- 29f3261: - Added `isEditableElement` — whether a user can edit an element's content or value directly (text inputs, textareas and `contenteditable`, unless read-only or disabled)
+  - Added `isVoidElement` — whether an element can never have children (`<input>`, `<br>`, ...), and exported the list of `voidTags`
+  - `parseSelector` is rewritten without regex and now supports Tailwind style class names and IDs (`md:hidden`, `-ml-2`, `w-1/2`, `p-0.5`, `bg-[#fff]`, `[&>div]:flex`) and CSS escaped names (`md\:hidden`)
+  - `css` now accepts `null` as a value in an object of properties (it removes the property), applies falsy values like `0` and `''` instead of skipping them, and handles `!important` with any spacing or casing
+  - Added the missing default export of `copyEvent`
+  - Corrected the `isHTMLChildElement` docs: `document.body` is not a child element (its `offsetParent` is always `null`), and neither are children of void elements
+- 29f3261: - `append`, `prepend`, `insertBefore`, `insertAfter` and `wrap` now infer the type of the created element from the leading tag of the given HTML or selector (`append('<input>')` is an `HTMLInputElement`, `append('.x')` an `HTMLDivElement`), and return the given node itself when one is passed. Pass a type argument to override the inferred type
+  - `append` and `prepend` can now be called without a root element, and then insert into `document.body`
+  - `insertBefore` and `insertAfter` now work on any element with a parent element, including ones in a detached tree (they used to need an element in the document)
+  - Added the `InsertResult`, `ElementFromMarkup`, `TagFromMarkup`, `LeadingLetters` and `Letter` types
+
+### Patch Changes
+
+- Updated dependencies [096c205]
+- Updated dependencies [29f3261]
+- Updated dependencies [2aa3697]
+- Updated dependencies [8f4d510]
+- Updated dependencies [5d9a229]
+- Updated dependencies [599e72a]
+- Updated dependencies [ed88c38]
+- Updated dependencies [9d59eaf]
+- Updated dependencies [29f3261]
+- Updated dependencies [29f3261]
+  - @jsfns/core@4.0.0
+
 ## 3.0.0
 
 ### Major Changes

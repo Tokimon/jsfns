@@ -1,5 +1,33 @@
 # @jsfns/core
 
+## 4.0.0
+
+### Major Changes
+
+- 2aa3697: - **BREAKING:** the `MicroEvents` class is replaced by the `microEvents()` factory function (now in `microEvents.ts`), for consistency with the rest of the package. Replace `new MicroEvents<T>()` with `microEvents<T>()`. The `MicroEvents<T>` type is still exported
+- ed88c38: - **BREAKING:** `fuzzySearch` is now a typo tolerant search at the start of the input instead of an in-order character match (`'src'` no longer matches `'search me'`). The search may deviate (insert, delete, substitute or swap two neighbouring characters) by up to `floor(searchWord.length * maxDeviation)` edits (default `0.2`), the first `exactPrefixLength` characters (default `2`) and the last `exactSuffixLength` (default `0`) must match exactly, and the rest of the input is ignored
+  - `caseSensitive` in the `fuzzySearch` options is now optional
+
+### Minor Changes
+
+- 29f3261: - Added `validateProperty` — checks the value at a JSON Pointer (via `getByPointer`) against a validator; a missing path is `false` and never reaches the validator. With a type guard it also narrows `input` to include the validated path (e.g. `'/user/name'` narrows `data` to have `user.name`)
+- 8f4d510: - Added `toStrippedText` — strips text down to a plain form for accent insensitive matching (e.g. before `fuzzySearch`): removes accents, replaces compatibility forms (`ﬁ` → `fi`), turns whitespace into spaces and typographic quotes into plain ones. Case is kept and the length may change
+- 5d9a229: - Added `getByPointer` — read a value from an object or array using a JSON Pointer (RFC 6901, e.g. `'/a/b/0'`); returns `{ success, value }` like `getProperty`. A pointer that doesn't start with `/` (including the empty string) fails
+- 599e72a: - Added `isOwnKey`, a type guard that checks whether a key is an own property of an object (rejecting inherited keys like `toString`) and narrows the key to `keyof` the object
+- 29f3261: - Added `toCapitalizedPhrase` — turns a string into capitalized words separated by spaces (`'camelCase'` → `'Camel Case'`)
+  - Added `isPrimitiveValue` — guard for a string, a finite number or a boolean
+  - `hash` now accepts multiple strings and/or arrays of strings, which are hashed together
+
+### Patch Changes
+
+- 096c205: - `getProperty` (and `deleteProperty`, which uses it) now only reads own properties — inherited keys like `constructor` and `__proto__` no longer resolve
+  - `getProperty` now returns a discriminated union (`{ success: true, value: T } | { success: false, value: null }`), so `value` narrows to `T` once `success` is checked
+  - Added the `SuccessfulPathResolution<T>` and `FailedPathResolution` types (the result types of `getProperty` and `getByPointer`)
+- 9d59eaf: - `uniqueArray` no longer copies iterables (`Set`, `Map` keys, generators, ...) into an intermediate array before de-duplicating them; only plain array-likes are converted first
+- 29f3261: - `toWords` and `capitalize` now support letters and digits from any language (`'ÉcoleÜber-straße'` → `['École', 'Über', 'straße']`) instead of only ASCII
+  - `DebounceCallback` now accepts callbacks with typed parameters and any return value (it used to be `(...args: unknown[]) => void`)
+  - Added the missing default export of `isEmpty`
+
 ## 3.0.0
 
 ### Major Changes
