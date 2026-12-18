@@ -1,5 +1,11 @@
 # @jsfns/web
 
+## 4.0.1
+
+### Patch Changes
+
+- 10345bc: - Fix the published `@jsfns/core` dependency (4.0.0 was published with `workspace:^`, which cannot be installed)
+
 ## 4.0.0
 
 ### Major Changes
