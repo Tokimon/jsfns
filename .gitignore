@@ -20,3 +20,5 @@ dist
 
 .zed
 .claude
+
+*.tgz

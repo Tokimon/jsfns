@@ -27,9 +27,7 @@
 	},
 	"homepage": "https://tokimon.github.io/jsfns/core",
 	"scripts": {
-		"prepublishOnly": "bun run validate && bun run build && bun run readme",
-		"postpublish": "bun run clean",
-		"dry-run": "bun run validate && bun run build && npm pack --dry-run",
+		"dry-run": "bun run validate && bun run build && bun pm pack --dry-run",
 		"build": "tsgo -p ./tsconfig.build.json",
 		"clean": "rm -rf ./dist",
 		"missing": "../../bin/missing.sh",
@@ -42,7 +40,7 @@
 		"lint": "biome check",
 		"format": "biome check --write",
 		"validate": "bun run lint && bun run defaults && bun run typecheck && bun run typedoc:validate && bun run test:coverage",
-		"release": "npm publish --provenance"
+		"release": "bun run validate && bun run build && bun run readme && bun pm pack --filename release.tgz && npm publish release.tgz --provenance && rm release.tgz && bun run clean"
 	},
 	"files": [
 		"dist",
